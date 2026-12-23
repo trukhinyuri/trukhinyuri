@@ -17,7 +17,7 @@ Take three or more servers, and #CloudRING turns them into a cloud that one engi
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/cloudring-dark.webp">
-  <img src="images/cloudring.webp" alt="The list of virtual machines in the #CloudRING web console" width="800">
+  <img src="images/cloudring.webp" alt="The page of one running virtual machine in the #CloudRING web console" width="800">
 </picture>
 
 ### [#OwnFrontier](https://ownfrontier.com/)
