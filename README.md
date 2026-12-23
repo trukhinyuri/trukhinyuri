@@ -26,7 +26,7 @@ An AI assistant on your computer, for things that have to be right. It works wit
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/ownfrontier-dark.webp">
-  <img src="images/ownfrontier.webp" alt="#OwnFrontier compares three offers and shows which numbers it checked (next version)" width="800">
+  <img src="images/ownfrontier.webp" alt="#OwnFrontier compares three offers and shows which numbers it checked" width="800">
 </picture>
 
 ### [repairplan](https://github.com/trukhinyuri/repairplan)
